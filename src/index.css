@@ -1,0 +1,12 @@
+body{margin:0;font-family:Arial,sans-serif;background:#eef1f5}
+.wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+.card{background:#fff;max-width:560px;width:100%;padding:32px;border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.08);text-align:center}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.bar{height:8px;background:#eee;border-radius:999px;margin-bottom:20px;overflow:hidden}
+.fill{height:100%;background:#111}
+button{padding:10px 16px;border:none;border-radius:10px;background:#111;color:#fff;cursor:pointer;margin:6px}
+button:disabled{opacity:.4;cursor:not-allowed}
+textarea{width:100%;min-height:120px;padding:10px;border-radius:12px;border:1px solid #ddd}
+.ratings{display:flex;flex-wrap:wrap;justify-content:center}
+.nav{margin-top:18px}
+h2{font-size:22px}
